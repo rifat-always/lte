@@ -1,0 +1,6 @@
+{
+  "name": "NetLock",
+  "description": "Precision 4G/5G/3G/2G network mode controller with Radio Info (4636) launcher, countdown timer, per-app auto-switch rules, live signal diagnostics, and latency probe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

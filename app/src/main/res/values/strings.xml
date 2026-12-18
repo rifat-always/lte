@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NetLock</string>
+    <string name="fgs_channel_name">NetLock Monitor</string>
+    <string name="fgs_channel_desc">Shows active network mode timers and per-app auto-switch status</string>
+    <string name="alerts_channel_name">Network Switch Alerts</string>
+    <string name="alerts_channel_desc">Actionable reminders to switch mobile network modes</string>
+    <string name="open_radio_info">Open 4636 Radio Info</string>
+    <string name="action_cancel_timer">Cancel Timer</string>
+    <string name="action_stop_monitor">Stop Monitor</string>
+</resources>
